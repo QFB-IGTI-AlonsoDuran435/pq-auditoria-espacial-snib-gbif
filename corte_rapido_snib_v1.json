@@ -1,0 +1,98 @@
+{
+  "grupobio_top8": {
+    "SNIBEjemplares_20261225_001012.zip": [
+      [
+        "Aves",
+        29145359
+      ],
+      [
+        "Plantas",
+        13567949
+      ],
+      [
+        "Invertebrados",
+        3999614
+      ],
+      [
+        "Mamíferos",
+        1316599
+      ],
+      [
+        "Reptiles",
+        668630
+      ],
+      [
+        "Peces",
+        493433
+      ],
+      [
+        "Hongos",
+        427665
+      ],
+      [
+        "Anfibios",
+        292352
+      ]
+    ],
+    "SNIBEjemplares_20261225_002033.zip": [
+      [
+        "Hongos",
+        422649
+      ]
+    ],
+    "SNIBEjemplares_20261225_061552.zip": [
+      [
+        "Aves",
+        10107982
+      ],
+      [
+        "Plantas",
+        989941
+      ],
+      [
+        "Invertebrados",
+        652229
+      ],
+      [
+        "Reptiles",
+        128141
+      ],
+      [
+        "Mamíferos",
+        97244
+      ],
+      [
+        "Bacterias",
+        54004
+      ],
+      [
+        "Peces",
+        40052
+      ],
+      [
+        "Hongos",
+        39511
+      ]
+    ],
+    "SNIBEjemplares_20261225_061825.zip": [
+      [
+        "Hongos",
+        39511
+      ]
+    ]
+  },
+  "pq_all_traslape": {
+    "001012": 540345,
+    "061552": 9144,
+    "interseccion": 9144,
+    "solo_061552": 0,
+    "union": 540345
+  },
+  "pq_bbox_traslape": {
+    "001012": 469057,
+    "061552": 9141,
+    "interseccion": 9141,
+    "solo_061552": 0,
+    "union": 469057
+  }
+}

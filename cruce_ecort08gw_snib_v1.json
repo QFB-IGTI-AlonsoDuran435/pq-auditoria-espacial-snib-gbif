@@ -1,0 +1,19 @@
+{
+  "version": "v1.0.1-shapely2-cp850",
+  "crs_ecort08gw": "EPSG:4326",
+  "is_geographic": true,
+  "n_poligonos_ecort08gw": 888,
+  "pq_bbox_unicos": 469057,
+  "pq_dentro_ecort08gw": 467064,
+  "pq_fuera_ecort08gw": 1993,
+  "columna_agrupacion": "DESECON1",
+  "top_grupos": {
+    "Sierras Templadas": 385546,
+    "Elevaciones Semiaridas Meridionales": 32731,
+    "California Mediterranea": 19357,
+    "Selvas Calido-Secas": 17288,
+    "Desiertos de America del Norte": 6756,
+    "Selvas Calido-Humedas": 3600,
+    "Grandes Planicies": 1786
+  }
+}

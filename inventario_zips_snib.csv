@@ -1,0 +1,5 @@
+﻿zip,sha256_12,archivo_interno,tam_descomprimido_mb,enc,sep,n_filas_aprox,n_cols,col_lon,col_lat,col_taxon
+SNIBEjemplares_20261225_001012.zip,beaf844f1b05,SNIBEjemplares_20261225_001012.csv,51972.06,utf-8-sig,"','",50345451,57,longitud,latitud,
+SNIBEjemplares_20261225_002033.zip,1f6b316e8ffb,SNIBEjemplares_20261225_002033.csv,351.05,utf-8-sig,"','",422649,57,longitud,latitud,
+SNIBEjemplares_20261225_061552.zip,5ae76ef98353,SNIBEjemplares_20261225_061553.csv,12112.45,utf-8-sig,"','",12178098,57,longitud,latitud,
+SNIBEjemplares_20261225_061825.zip,ef1937c13793,SNIBEjemplares_20261225_061825.csv,36.27,utf-8-sig,"','",39511,57,longitud,latitud,

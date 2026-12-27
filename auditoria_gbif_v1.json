@@ -1,0 +1,39 @@
+{
+  "archivo": "C:\\Users\\duran\\Downloads\\0016551-261214114630708.zip",
+  "total_filas": 169991,
+  "gbifID_no_vacios": 169991,
+  "con_coords": 169861,
+  "coords_0_0": 0,
+  "en_bbox_mexico": 169850,
+  "pq_en_bbox_union_genus_acceptedGenus": 1564,
+  "top_basisOfRecord": {
+    "HUMAN_OBSERVATION": 169762,
+    "MATERIAL_SAMPLE": 123,
+    "PRESERVED_SPECIMEN": 103,
+    "MATERIAL_CITATION": 3
+  },
+  "top_genus": {
+    "Ipomoea": 4925,
+    "Salvia": 4203,
+    "Tillandsia": 2983,
+    "Euphorbia": 2715,
+    "Solanum": 2281,
+    "Ricinus": 2077,
+    "Asclepias": 1891,
+    "Stenocereus": 1757,
+    "Echinocereus": 1665,
+    "Cylindropuntia": 1651,
+    "Ferocactus": 1449,
+    "Opuntia": 1427,
+    "Buddleja": 1321,
+    "Pachycereus": 1266,
+    "Mammillaria": 1203
+  },
+  "top_acceptedGenus": {
+    "<VACIO>": 169991
+  },
+  "pq_bbox_por_acceptedGenus": {
+    "Quercus": 1003,
+    "Pinus": 561
+  }
+}

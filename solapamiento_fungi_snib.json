@@ -1,0 +1,52 @@
+{
+  "resumen_por_archivo": {
+    "061552": {
+      "filas_leidas": 12178098,
+      "filas_fungi": 39511,
+      "ids_unicos": 39511,
+      "ids_no_numericos": 39511,
+      "versiones": {
+        "2025-12": 8984,
+        "2024-12": 30527
+      }
+    },
+    "061825": {
+      "filas_leidas": 39511,
+      "filas_fungi": 39511,
+      "ids_unicos": 39511,
+      "ids_no_numericos": 39511,
+      "versiones": {
+        "2025-12": 8984,
+        "2024-12": 30527
+      }
+    },
+    "002033": {
+      "filas_leidas": 422649,
+      "filas_fungi": 422649,
+      "ids_unicos": 422649,
+      "ids_no_numericos": 422648,
+      "versiones": {
+        "2025-12": 9553,
+        "2024-12": 413096
+      }
+    }
+  },
+  "intersecciones_pares": {
+    "061552_inter_061825": {
+      "interseccion": 39511,
+      "pct_de_061552": 100.0,
+      "pct_de_061825": 100.0
+    },
+    "061552_inter_002033": {
+      "interseccion": 39511,
+      "pct_de_061552": 100.0,
+      "pct_de_002033": 9.35
+    },
+    "061825_inter_002033": {
+      "interseccion": 39511,
+      "pct_de_061825": 100.0,
+      "pct_de_002033": 9.35
+    }
+  },
+  "interseccion_triple_061552_061825_002033": 39511
+}

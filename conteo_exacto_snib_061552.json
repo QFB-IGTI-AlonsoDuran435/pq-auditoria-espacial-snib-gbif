@@ -1,0 +1,85 @@
+[
+  {
+    "etiqueta": "CANDIDATO_061552",
+    "archivo": "SNIBEjemplares_20261225_061552.zip",
+    "total_filas": 12178098,
+    "total_fungi_plantae": 1015330,
+    "por_reinovalido": {
+      "Plantae": 976298,
+      "Fungi": 39032
+    },
+    "por_grupobio_en_objetivo": {
+      "Plantae | Plantas": 976298,
+      "Fungi | Hongos": 39032
+    },
+    "por_version_y_reino": {
+      "2024-12": {
+        "Plantae": 771425,
+        "Fungi": 30187
+      },
+      "2025-12": {
+        "Plantae": 204873,
+        "Fungi": 8845
+      }
+    },
+    "por_anio_y_reino": {
+      "2020": {
+        "Plantae": 174198,
+        "Fungi": 6698
+      },
+      "2021": {
+        "Plantae": 190690,
+        "Fungi": 7588
+      },
+      "2022": {
+        "Plantae": 202081,
+        "Fungi": 8241
+      },
+      "2023": {
+        "Plantae": 230722,
+        "Fungi": 9344
+      },
+      "2024": {
+        "Plantae": 178549,
+        "Fungi": 7161
+      },
+      "2025": {
+        "Plantae": 58
+      }
+    },
+    "mexico_por_reino": {
+      "Plantae": 976231,
+      "Fungi": 39019
+    },
+    "top_estados_por_reino": {
+      "Fungi": {
+        "JALISCO": 4281,
+        "VERACRUZ DE IGNACIO DE LA LLAVE": 3826,
+        "MEXICO": 3351,
+        "CIUDAD DE MEXICO": 3134,
+        "BAJA CALIFORNIA": 2587,
+        "NUEVO LEON": 2226,
+        "MORELOS": 2162,
+        "OAXACA": 2088,
+        "MICHOACAN DE OCAMPO": 1966,
+        "CHIAPAS": 1347,
+        "PUEBLA": 1226,
+        "QUINTANA ROO": 1093
+      },
+      "Plantae": {
+        "BAJA CALIFORNIA": 160164,
+        "SINALOA": 70623,
+        "CIUDAD DE MEXICO": 57473,
+        "BAJA CALIFORNIA SUR": 56627,
+        "JALISCO": 52268,
+        "MEXICO": 51481,
+        "NUEVO LEON": 48429,
+        "OAXACA": 45174,
+        "GUANAJUATO": 36368,
+        "CHIAPAS": 34823,
+        "VERACRUZ DE IGNACIO DE LA LLAVE": 34392,
+        "CHIHUAHUA": 34150
+      }
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "version": "v1.3.0-shapely22-npint-pyproj-cp850-gbif-pq",
+  "archivo_gbif": "0016551-261214114630708.zip",
+  "shapefile_usado": "C:\\Users\\duran\\Downloads\\capas_base\\geo\\ecort08cw.shp",
+  "crs_origen_puntos": "EPSG:4326",
+  "crs_shapefile_fuente": "prj",
+  "crs_shapefile_nombre": "Mex_INEGI_Lambert_Conformal_Conic",
+  "n_poligonos_ecort08gw": 888,
+  "pq_bbox_filtrados": 1564,
+  "pq_dentro_ecort08gw": 1560,
+  "pq_fuera_ecort08gw": 4,
+  "columna_agrupacion": "DESECON1",
+  "top_grupos": {
+    "Sierras Templadas": 648,
+    "California Mediterranea": 647,
+    "Selvas Calido-Secas": 105,
+    "Elevaciones Semiaridas Meridionales": 68,
+    "Desiertos de America del Norte": 38,
+    "Grandes Planicies": 29,
+    "Selvas Calido-Humedas": 25
+  },
+  "genero_dentro": {
+    "Quercus": 1000,
+    "Pinus": 560
+  },
+  "genero_fuera": {
+    "Quercus": 3,
+    "Pinus": 1
+  }
+}

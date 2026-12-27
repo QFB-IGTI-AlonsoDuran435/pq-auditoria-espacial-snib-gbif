@@ -1,0 +1,57 @@
+ 1. idejemplar
+ 2. numcatalogo
+ 3. numcolecta
+ 4. coleccion
+ 5. institucion
+ 6. fechacolecta
+ 7. aniocolecta
+ 8. calificadordeterminacion
+ 9. procedenciaejemplar
+10. ejemplarfosil
+11. obsusoinfo
+12. formadecitar
+13. licenciauso
+14. proyecto
+15. urlorigen
+16. ultimafechaactualizacion
+17. version
+18. familia
+19. genero
+20. especie
+21. categoriainfraespecie
+22. categoriainfraespecie2
+23. reinovalido
+24. phylumdivisionvalido
+25. clasevalida
+26. ordenvalido
+27. familiavalida
+28. generovalido
+29. especievalida
+30. categoriainfraespecievalida
+31. categoriainfraespecie2valida
+32. autorvalido
+33. grupobio
+34. subgrupobio
+35. cites
+36. iucn
+37. nom059
+38. prioritaria
+39. nivelprioridad
+40. exoticainvasora
+41. endemismo
+42. longitud
+43. latitud
+44. paisoriginal
+45. paismapa
+46. estadooriginal
+47. estadomapa
+48. municipiooriginal
+49. municipiomapa
+50. localidad
+51. anp
+52. altitudmapa
+53. regionmarinamapa
+54. incertidumbreXY
+55. cuencahidrograficamapa
+56. ecorregionterrestremapa
+57. geoportal
